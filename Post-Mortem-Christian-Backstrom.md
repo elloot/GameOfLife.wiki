@@ -1,0 +1,14 @@
+
+I detta projekt har vi skapat en simulator om hur celler dör, lever och utvecklar  med ett par olika argument. Vi började detta projekt med att göra ett klass diagram. I detta diagram använda vi oss av de olika substantiv som stog i wikipedia dokumentet för att kunna få ut relevanata klassnamn och kunna förstå denna simulering. Efter vi fått detta klass diagram färdigt och förståt hur vi ville göra detta började vi att koda och fick även ändra lite på klasserna och såg till att de skulle funka bra ihop med varandra. 
+
+I detta projekt har vi använt oss av objekt orienterad programmering och klass diagram. Klass diagramet använde vi eftersom att vi skulle få en förståelse över hur programmet skulle läggas upp och vilket sätt det skulle byggas. Vi gjorde olika klasser för de olika sakerna i detta program för att de skulle bli mer tydligt vad som är vad och vad de ska göra. Detta är objekt orienterad programmering.
+
+
+Vi började detta projekt med att läsa igenom och ta ut alla substantiv från Conways Game Of Life wikipedia artikel. Detta eftersom vi skulle förstå hur detta program ska funka och hur vi ska göra det. Efter vi hade fått ut alla klass namn började vi tänka vad alla de olika klasserna skulel ha för metoder och vilka attribut. Detta var vårat planeringsarbete och sedan började vi koda efter detta kass diagram. 
+
+I vårat arbete har det gått väldigt bra att kunna ändra på de olika klasserna efersom att de måste passa ihop med varandra och kunna kommunisera på ett sätt som är tydligt och förståeligt. Detta gick väldigt bra eftersom vi hade gjort det väldigt tydligt och djupgående i vårat klass diagram. Det gjorde att det blev väldgit lätt att följa och snabbt få upp en struktur som var lätt att förstå i vårat program. 
+
+Jag tyckte att detta med att planera i grupp har varit väldigt svårt eftersom alla tänker på olika sätt och har sina egna idéer på hur man ska göra ett program och hur planering borde vara. Detta gjorde att när man skulle göra det tillsammans samtidigt blev det en väldigt stor krock. Jag tycker hellre att man ska göra varsin panering och sedan presentera de för varandra och komma överrens om en enig version av arbetet.
+
+
+Detta projekt överlag har varit smidigt och lättsamt fört fram men jag skulle vela ha en mer anpassad planeringsarbete för att det ska gå smidigare i början. Våran produkt tycker jag har varit en succé i det faktum att programmet funkar fel fritt. Jag skulle dock ha velat lagt in lite mer av en gui eftersom att det blir lättare att se på. Jag skulle gärna vela utveckla mina planerings egenskaper och bli mer tydligare i mitt planerings arbete. Detta kan man lätt göra genom att ha fler grupparbeten och använda lite olika planerings sätt.
